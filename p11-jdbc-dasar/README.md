@@ -1,3 +1,9 @@
+CRUDBukuKonsol:
+
+![Gambar CRUDBukuKonsol](https://github.com/Zulfy-UNISKA/pbo2-2410010331/blob/main/p11-jdbc-dasar/doksiliCRUDBukuKonsol.png?raw=true)
+
+
+---
 Eksperimen: lakukan satu per satu, amati hasilnya, lalu kembalikan seperti semula.
 1. Klik Stop di Laragon, lalu jalankan UjiKoneksi. Pesan apa yang muncul?
 2. Ganti nama config.properties menjadi config.txt, lalu jalankan UjiKoneksi. Exception apa yang terjadi
